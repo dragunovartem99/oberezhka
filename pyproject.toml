@@ -3,7 +3,7 @@ name = "oberezhka"
 version = "0.1.0"
 description = "A small handmade doll showcase with a Russian Django admin"
 requires-python = ">=3.13"
-dependencies = ["Django>=5.2,<5.3", "Pillow>=11.3", "gunicorn>=23", "whitenoise>=6.9"]
+dependencies = ["Django>=6.1,<6.2", "Pillow>=11.3", "gunicorn>=23", "whitenoise>=6.9"]
 
 [dependency-groups]
 dev = ["ruff>=0.12"]
